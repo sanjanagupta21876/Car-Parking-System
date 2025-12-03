@@ -1,0 +1,1 @@
+A Smart Parking System in C using DSA concepts like linked lists, queues, and time-based billing. Features real-time slot allocation, waiting queue management, vehicle history tracking, and automated billing. Clean, efficient, and perfect for learning data structures through a practical project.
